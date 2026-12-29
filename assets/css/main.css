@@ -2489,7 +2489,7 @@ input, select, textarea {
 		.button.primary {
 			background-color: #BCA477;
 			box-shadow: none !important;
-			color: #ffffff !important;
+			color: #151515 !important;
 		}
 
 			input[type="submit"].primary:hover,
